@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Outfit:wght@100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'League Spartan', 'Outfit', sans-serif;
+}
+
+body{
+    height:100vh;
+}
+#header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 80px;
+/* border:1px solid; */
+background-color: #E3E6F3;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+position: sticky;
+top:0;
+left:0;
+width:100%;
+z-index:999;
+
+}
+
+#header img{
+    /* border: 1px solid; */
+    width:160px;
+     height:60px;
+    display:block;
+}
+
+
+#nav{
+    display:flex;
+    justify-content: space-evenly;
+align-items: center;
+
+list-style: none;
+font-size: 18px;
+gap:50px;
+padding: 20px;
+margin: 10px;
+
+}
+#nav li{
+    position: relative;
+}
+#nav a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color:black;
+transition: 0.3s ease;
+padding-bottom: 3px;
+
+}
+#nav li a:hover
+/* #nav li a.active */
+{
+    color:#088178;
+    border-bottom: 2px solid #088178;
+    
+}
+/* 
+#nav li a.active::after,
+#nav li a:hover::after
+{
+    content: '';
+    width:30px;
+    height:2px;
+    background: #088178;
+    position: absolute;
+    bottom: -4px;
+    left:20px;
+} */
+
+/* home Page */
+#hero{
+
+background-image: url(./assets/banner.avif);
+height:80vh;
+width:100%;
+background-size: cover;
+background-position: top 25% right 0;
+padding: 0 80px;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+flex-direction: column;
+}
+
+#hero h4{
+  font-size: 40px;
+padding-bottom: 15px;
+}
+#hero h1{
+    color:#b433b4;
+    font-size: 55px;
+    margin: 5px 0px;
+}
+#hero p{
+    padding:5px 0; 
+}
+#hero button{
+    cursor: pointer;
+    background-color: #088178;
+padding: 10px 20px;
+border: 0;
+margin-top: 20px;
+border-radius: 40px;
+color:white;
+}
+
+/* features */
+
+#features{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 60px;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+}
+
+.feature-box{
+    width:220px;
+    height:200px;
+      margin: 10px;
+      border:1px solid rgb(230, 224, 224);
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      padding: 10px;
+      border-radius: 20px;
+   
+}
+.feature-box img{
+    width:200px;
+    height:160px;
+    padding-bottom: 10px;
+
+  
+}
+.feature-box:hover{
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.products-Container{
+    text-align: center;
+    background-color: #ebdfec;
+    padding: 30px 0px;
+}
+.products-Container h2{
+font-size: 50px;
+padding:2px ;
+margin-bottom: 30px;
+color:#088178
+}
+
+.products-Container p{
+    font-size: 20px;
+    margin: 20px 0px;
+    /* background-image: url(/assets/bgtxt.jpg);
+   background-size: cover;
+   background-position: center; */
+}
+.products{
+    margin:  50px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:50px;
+}
+.pro{
+    /* flex-basis: 25%; */
+    /* width:160; */
+    min-width:240px;
+    border: 2px solid rgb(228, 223, 223);
+    height:400px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(0,0,0,0.02) ;
+margin: 5px;
+background-color: white;
+border-radius: 8px;
+}
+.pro img{
+    height:250px; 
+    width:220px;
+    margin: 10px;
+}
+.des h5{
+    margin: 5px;
+    color:#088178;
+
+}
+/* .des star{
+    margin: px 10px;
+} */
+
+.des h4{
+    margin: 10px 0px;
+}
+.pro:hover{
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+
+
+}
